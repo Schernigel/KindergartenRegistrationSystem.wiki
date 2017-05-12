@@ -1,4 +1,5 @@
 1. Registration of new users.
+
 2. Registration of a child in kindergarten according to the main queue
 3. View information about the kindergartens and staff
 4. The ability to edit the profile.
