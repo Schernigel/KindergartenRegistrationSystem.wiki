@@ -1,0 +1,1 @@
+![](https://github.com/Schernigel/KindergartenRegistrationSystem/blob/master/RegistrationSystem.DataBase/Image/Database%20visual%20model.png)
